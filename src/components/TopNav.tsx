@@ -1,9 +1,11 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   RotateCcw,
+  Trash2,
   Compass,
   LayoutGrid,
   GraduationCap,
@@ -11,7 +13,12 @@ import {
   Home,
   LogOut,
 } from "lucide-react";
-import { resetClassroomData } from "@/lib/storage";
+import {
+  clearAllObservations,
+  hasAnyObservations,
+  loadStudents,
+  resetClassroomData,
+} from "@/lib/storage";
 import { logoutTeacher } from "@/components/TeacherAuthGate";
 
 interface TopNavProps {
@@ -20,6 +27,11 @@ interface TopNavProps {
 
 export function TopNav({ onReset }: TopNavProps) {
   const pathname = usePathname();
+  const [hasData, setHasData] = useState(true);
+
+  useEffect(() => {
+    setHasData(hasAnyObservations(loadStudents()));
+  }, [pathname]);
 
   const links = [
     { href: "/", label: "Ana Sayfa", icon: Home },
@@ -28,8 +40,14 @@ export function TopNav({ onReset }: TopNavProps) {
     { href: "/parent/ali", label: "Veli Görünümü", icon: HeartHandshake },
   ];
 
-  const handleReset = () => {
-    resetClassroomData();
+  const handleToggleData = () => {
+    if (hasData) {
+      clearAllObservations();
+      setHasData(false);
+    } else {
+      resetClassroomData();
+      setHasData(true);
+    }
     if (onReset) {
       onReset();
     } else {
@@ -79,12 +97,29 @@ export function TopNav({ onReset }: TopNavProps) {
 
           <button
             type="button"
-            onClick={handleReset}
-            title="Sentetik demo verilerini başlangıç haline sıfırla"
-            className="ml-1.5 flex items-center gap-1.5 rounded-xl border border-stone-200 bg-white px-3 py-2 text-xs font-bold text-stone-600 transition hover:border-amber-400 hover:text-[#261b16]"
+            onClick={handleToggleData}
+            title={
+              hasData
+                ? "Tüm gözlem kayıtlarını sıfırla (boş sınıfla baştan başla)"
+                : "Örnek 6 öğrencili demo gözlem verilerini geri yükle"
+            }
+            className={`ml-1.5 flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-bold transition ${
+              hasData
+                ? "border-stone-200 bg-white text-stone-600 hover:border-amber-400 hover:text-[#261b16]"
+                : "border-amber-400 bg-amber-50 text-[#261b16] hover:bg-amber-100"
+            }`}
           >
-            <RotateCcw className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Sıfırla</span>
+            {hasData ? (
+              <>
+                <Trash2 className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">Gözlemleri Temizle</span>
+              </>
+            ) : (
+              <>
+                <RotateCcw className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">Demo Verisi Yükle</span>
+              </>
+            )}
           </button>
 
           <button

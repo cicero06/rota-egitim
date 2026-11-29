@@ -1,7 +1,38 @@
+import { DOMAIN_ORDER } from "@/data/intelligences";
 import { SEED_STUDENTS } from "@/data/seed-classroom";
-import { StudentProfile } from "@/types/mese";
+import { DomainMetricsMap, StudentProfile } from "@/types/mese";
 
 const STORAGE_KEY = "mese_classroom_students_v3";
+
+function createEmptyMetrics(): DomainMetricsMap {
+  return DOMAIN_ORDER.reduce((acc, domain) => {
+    acc[domain] = { engagedCount: 0, observedSessions: 0 };
+    return acc;
+  }, {} as DomainMetricsMap);
+}
+
+export function hasAnyObservations(students: StudentProfile[]): boolean {
+  return students.some(
+    (s) =>
+      s.recentObservations.length > 0 ||
+      DOMAIN_ORDER.some((d) => (s.metrics[d]?.observedSessions ?? 0) > 0)
+  );
+}
+
+export function clearAllObservations(): StudentProfile[] {
+  const emptyStudents: StudentProfile[] = SEED_STUDENTS.map((s) => ({
+    ...s,
+    metrics: createEmptyMetrics(),
+    previousWeekMetrics: createEmptyMetrics(),
+    recentObservations: [],
+    latestSummary:
+      "Henüz gözlem kaydı eklenmedi. Sınıf tahtasındaki etkinliklerden gözlem ekledikçe pasaport canlı olarak güncellenir.",
+  }));
+  if (typeof window !== "undefined") {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(emptyStudents));
+  }
+  return emptyStudents;
+}
 
 export function loadStudents(): StudentProfile[] {
   if (typeof window === "undefined") return SEED_STUDENTS;
