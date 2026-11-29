@@ -56,7 +56,7 @@ export function TopNav({ onReset }: TopNavProps) {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-stone-200/80 bg-[#faf6ee]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-stone-200/80 bg-[#faf6ee]/90 backdrop-blur-md print:hidden">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3">
         <Link href="/" className="group flex items-center gap-3">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#261b16] text-[#f2db8f] shadow-xs transition-transform group-hover:scale-105">
