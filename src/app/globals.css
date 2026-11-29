@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/*
+  Meşe palette: warm mustard + soft apricot, with cocoa browns
+  for dark surfaces and stone (warm gray) for neutral text.
+  Tailwind v4 reads these and generates bg-mustard-500, text-apricot-700, etc.
+*/
+@theme {
+  --color-paper: #faf6ee;
+
+  --color-mustard-50: #fdf8e9;
+  --color-mustard-100: #f9edc6;
+  --color-mustard-200: #f2db8f;
+  --color-mustard-300: #e9c55a;
+  --color-mustard-400: #dfae33;
+  --color-mustard-500: #c9971c;
+  --color-mustard-600: #a97c14;
+  --color-mustard-700: #866113;
+  --color-mustard-800: #6a4d15;
+  --color-mustard-900: #574016;
+  --color-mustard-950: #2f2209;
+
+  --color-apricot-50: #fef6f0;
+  --color-apricot-100: #fde9db;
+  --color-apricot-200: #fad0b5;
+  --color-apricot-300: #f5b088;
+  --color-apricot-400: #ef9259;
+  --color-apricot-500: #e8793b;
+  --color-apricot-600: #d0602a;
+  --color-apricot-700: #ad4b22;
+  --color-apricot-800: #8a3d22;
+  --color-apricot-900: #70341f;
+  --color-apricot-950: #3c180d;
+
+  --color-cocoa-50: #f8f4f0;
+  --color-cocoa-100: #ede4da;
+  --color-cocoa-200: #dbc9b6;
+  --color-cocoa-300: #c4a88c;
+  --color-cocoa-400: #ab8a6a;
+  --color-cocoa-500: #957252;
+  --color-cocoa-600: #7c5c43;
+  --color-cocoa-700: #644938;
+  --color-cocoa-800: #533d31;
+  --color-cocoa-900: #45342b;
+  --color-cocoa-950: #261b16;
+
+  --font-sans: var(--font-body), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-heading), Georgia, serif;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-stone-800);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  70%,
+  100% {
+    transform: scale(1.12);
+    opacity: 0;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-pulse-ring,
+  .animate-bounce {
+    animation: none;
+  }
+}

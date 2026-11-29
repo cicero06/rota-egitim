@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export
+.next/
+out/
+tsconfig.tsbuildinfo
+
+# Firebase local cache
+.firebase/
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Local demo video assets
+demo-assets/
+
+# OS files
+.DS_Store
