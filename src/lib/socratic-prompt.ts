@@ -319,7 +319,7 @@ export function buildEducatorApprovedSocraticResponse(
       { q: string; followUp: string; replies: string[] }
     > = {
       interpersonal: {
-        q: `Merhaba ${payload.studentName}! Öğrenme pasaportunda takım ve paylaşım oyunlarına yüksek ilgi gösterdiğin görünüyor. "${payload.topic}" konusunu 4 arkadaş arasında adil paylaşacağımız bir görev gibi düşünsek, herkesin eşit pay aldığını nasıl kanıtlarsın?`,
+        q: `Merhaba ${payload.studentName}! Öğrenme haritanda takım ve paylaşım oyunlarına yüksek ilgi gösterdiğin görünüyor. "${payload.topic}" konusunu 4 arkadaş arasında adil paylaşacağımız bir görev gibi düşünsek, herkesin eşit pay aldığını nasıl kanıtlarsın?`,
         followUp: "Sınıf veya evdeki 4 nesneyi masada bölerek tahminini test et.",
         replies: [
           "Önce 4 eşit parçaya bölerim",
@@ -395,7 +395,7 @@ export function buildEducatorApprovedSocraticResponse(
     const selected = primaryCuratedBank[familiarId];
     return {
       question: selected.q,
-      pedagogicalReason: `İlkokul (7–10 yaş) Bağlamsal Öğrenme Pasaportu: Geçmiş gözlemler kesin etiket değil bağlam olarak kullanıldı; ${familiar.label} ilgisinden köprü kurularak eğitimci onaylı Sokratik soru sunuldu.`,
+      pedagogicalReason: `İlkokul (7–10 yaş) Bağlamsal Öğrenme Haritası: Geçmiş gözlemler kesin etiket değil bağlam olarak kullanıldı; ${familiar.label} ilgisinden köprü kurularak eğitimci onaylı Sokratik soru sunuldu.`,
       bridgedDomain: familiarId,
       classroomFollowUp: selected.followUp,
       suggestedQuickReplies: selected.replies,

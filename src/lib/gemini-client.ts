@@ -84,7 +84,7 @@ export async function generateLiveSocraticTurn(
   const systemInstruction = `Sen Rota Eğitim platformunun Sokratik Öğrenme Rehberisin.
 Görev: Öğrenciye ASLA hazır cevap vermeden, kendi kendine keşfetmesini sağlayan sıcak, doğal ve akıllı Sokratik sorular sormak.
 
-ÖĞRENCİNİN YAŞAYAN ÖĞRENME PASAPORTU (Kesin etiket değil, bağlamsal ipucudur):
+ÖĞRENCİNİN ÖĞRENME HARİTASI (Kesin etiket değil, bağlamsal ipucudur):
 - Öğrenci adı: ${payload.studentName}
 - Yaş grubu: ${ageLabel}
 - Gözlemlenen ilgi alanları: ${primary.label} (${primary.socraticBridgeHint}) ve ${secondary.label}
@@ -111,7 +111,7 @@ KURALLAR:
 
   const promptText = payload.studentMessage
     ? `Önceki konuşma:\n${formattedHistory}\n\n${payload.studentName}'nin son mesajı: "${payload.studentMessage}"\nBu mesaja doğrudan ve doğal biçimde karşılık verip Sokratik olarak devam et.`
-    : `Konu: "${payload.topic}". ${payload.studentName} için Öğrenme Pasaportuna uygun ilk Sokratik giriş sorusunu oluştur.`;
+    : `Konu: "${payload.topic}". ${payload.studentName} için Öğrenme Haritasına uygun ilk Sokratik giriş sorusunu oluştur.`;
 
   let lastError = "Bilinmeyen API hatası";
 

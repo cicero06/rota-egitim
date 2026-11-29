@@ -3,7 +3,7 @@ import { ClassroomActivity } from "@/types/mese";
 /**
  * Sınıf Tahtası · 8 Öğrenme Alanı Mini Etkinlikleri (Meşe 2.0).
  * Tüm sınıf aynı ders oturumunda akıllı tahtadan ilgili alanın mini etkinliğini başlatır;
- * öğretmen gözlemlerini kanıta dayalı Öğrenme Pasaportuna kaydeder (etiketleme yok).
+ * öğretmen gözlemlerini kanıta dayalı Öğrenme Haritasına kaydeder (etiketleme yok).
  */
 export const CLASSROOM_ACTIVITIES: ClassroomActivity[] = [
   {

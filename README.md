@@ -1,6 +1,6 @@
 # Rota Eğitim
 
-Okul öncesinden 7+ yaşa uzanan, çocukları puanlamadan veya etiketlemeden oyun içi gerçek gözlem izleriyle tanıyan öğrenme pasaportu ve Sokratik rehberlik platformu.
+Okul öncesinden 7+ yaşa uzanan, çocukları puanlamadan veya etiketlemeden oyun içi gerçek gözlem izleriyle tanıyan öğrenme haritası ve Sokratik rehberlik platformu.
 
 **Canlı Demo:** [https://rota-egitim-odtu.web.app](https://rota-egitim-odtu.web.app)
 
@@ -16,7 +16,7 @@ Erken çocukluk döneminde yapılan standart testler çocukları tek bir skorla 
 - **Akıllı Tahta Merkezli Sınıf Deneyimi:** 8 farklı öğrenme alanında toplam **32 tam ekran etkileşimli sahne** (`3–4`, `4–5`, `5–6` yaş uyarlaması, Türkçe sesli anlatım ve Web Audio ritim/melodi sentezi).
 - **Sahneye Özel Gözlem Çekmecesi:** Öğretmen dersten kopmadan her sahneye özel somut davranışları tek dokunuşla kaydeder.
 - **Veli Raporu ve Ev Oyunları:** Aileler çocuğun sınıf içi eğilimlerini sade bir dille görür ve evde oynayabilecekleri somut oyun önerileri alır.
-- **7+ Yaş Sokratik Öğrenme Rehberi:** Yaşayan Öğrenme Pasaportu'nu bağlam olarak okuyan rehber, hazır cevap vermek yerine çocuğa kendi çözümünü bulduran Sokratik sorular sorar (isteğe bağlı canlı Gemini Flash bağlantısı + yerel yedek motor).
+- **7+ Yaş Sokratik Öğrenme Rehberi:** Öğrenme Haritası'nı bağlam olarak okuyan rehber, hazır cevap vermek yerine çocuğa kendi çözümünü bulduran Sokratik sorular sorar (isteğe bağlı canlı Gemini Flash bağlantısı + yerel yedek motor).
 
 ---
 
@@ -63,7 +63,7 @@ src/
 ├── app/
 │   ├── page.tsx                 # Ana sayfa
 │   ├── play/page.tsx            # Akıllı Tahta Merkezi (8 macera) & 7+ Sokratik Rehber
-│   ├── teacher/page.tsx         # Öğretmen Paneli & Yaşayan Öğrenme Pasaportu
+│   ├── teacher/page.tsx         # Öğretmen Paneli & Öğrenme Haritaları
 │   └── parent/[studentId]/      # Veli Raporu ve Ev Oyunları
 ├── components/
 │   ├── adventure/               # 8 öğrenme alanının tam ekran etkileşimli sahneleri

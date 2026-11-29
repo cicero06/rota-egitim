@@ -26,7 +26,7 @@ export function clearAllObservations(): StudentProfile[] {
     previousWeekMetrics: createEmptyMetrics(),
     recentObservations: [],
     latestSummary:
-      "Henüz gözlem kaydı eklenmedi. Sınıf tahtasındaki etkinliklerden gözlem ekledikçe pasaport canlı olarak güncellenir.",
+      "Henüz gözlem kaydı eklenmedi. Sınıf tahtasındaki etkinliklerden gözlem ekledikçe öğrenme haritası canlı olarak güncellenir.",
   }));
   if (typeof window !== "undefined") {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(emptyStudents));

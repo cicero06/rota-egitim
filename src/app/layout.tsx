@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Rota Eğitim | Öğrenme Gözlemi ve Eğitimci Onaylı Sokratik Destek",
   description:
-    "Rota Eğitim: Kalabalık anaokulu sınıflarında tüm sınıfın katıldığı çok yönlü etkinliklerle öğretmen gözlemlerini kanıta dayalı Yaşayan Öğrenme Pasaportuna dönüştüren EdTech platformu.",
+    "Rota Eğitim: Kalabalık anaokulu sınıflarında tüm sınıfın katıldığı çok yönlü etkinliklerle öğretmen gözlemlerini kanıta dayalı Öğrenme Haritasına dönüştüren EdTech platformu.",
 };
 
 export default function RootLayout({

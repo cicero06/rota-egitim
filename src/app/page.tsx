@@ -38,7 +38,7 @@ export default function HomePage() {
                 <strong className="text-[#261b16]">Rota Eğitim</strong>, anaokulu
                 sınıflarında tüm sınıfın katıldığı 8 öğrenme alanı etkinliğiyle
                 öğretmen gözlemlerini kanıta dayalı{" "}
-                <strong className="text-[#261b16]">Yaşayan Öğrenme Pasaportuna</strong>{" "}
+                <strong className="text-[#261b16]">Öğrenme Haritasına</strong>{" "}
                 dönüştürür; ileriki yaşlarda çocuğun kendi kendine öğrenmesini
                 destekleyen Sokratik bir rehbere evrilir.
               </p>
@@ -211,7 +211,7 @@ export default function HomePage() {
                 <HeartHandshake className="h-5 w-5" />
               </div>
               <h2 className="text-lg font-black text-[#261b16]">
-                Veli Öğrenme Pasaportu
+                Veli Öğrenme Haritası
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-stone-600">
                 Haftalık katılım gözlemleri, yeni keşif fırsatları ve evde 10 dakikada
@@ -233,7 +233,7 @@ export default function HomePage() {
                 Etiketlemeyen Bağlamsal Süreklilik
               </p>
               <h2 className="mt-1 text-2xl font-black text-[#261b16]">
-                Yaşayan Öğrenme Pasaportu Nasıl İşler?
+                Öğrenme Haritası Nasıl İşler?
               </h2>
             </div>
             <Link

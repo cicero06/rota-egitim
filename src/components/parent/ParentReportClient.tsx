@@ -117,7 +117,7 @@ export function ParentReportClient({ studentId }: { studentId: string }) {
               </span>
               <div>
                 <span className="rounded-full bg-[#261b16] px-3 py-0.5 text-[11px] font-black text-[#f2db8f] print:text-[10px]">
-                  YAŞAYAN ÖĞRENME PASAPORTU · VELİ RAPORU
+                  ÖĞRENME HARİTASI · VELİ RAPORU
                 </span>
                 <h1 className="mt-1 text-2xl font-black text-[#261b16] print:mt-0.5 print:text-xl">
                   Haftalık Etkinlik Gözlem Özeti: {student.name}

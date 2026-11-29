@@ -1046,7 +1046,7 @@ function PlayWorkspace() {
                         </span>
                         <p className="mt-1 text-xs font-semibold leading-relaxed text-emerald-50 sm:text-sm">
                           Bu ekran, okul öncesinde toplanan{" "}
-                          <strong>Yaşayan Öğrenme Pasaportunun</strong> öğrenci 7+ yaşa
+                          <strong>Öğrenme Haritasının</strong> öğrenci 7+ yaşa
                           geldiğinde kendi kendine Sokratik öğretimi nasıl kişiselleştirdiğini
                           gösterir. Aynı derste{" "}
                           <strong className="text-amber-300">Ali → Ela → Kerem</strong>{" "}
@@ -1123,7 +1123,7 @@ function PlayWorkspace() {
                         </span>
                         <div>
                           <span className="rounded-full bg-violet-100 px-2 py-0.5 text-[10px] font-black text-violet-800">
-                            YAŞAYAN ÖĞRENME PASAPORTU
+                            ÖĞRENME HARİTASI
                           </span>
                           <h2 className="text-lg font-black text-slate-900">
                             {socraticStudent.name} ·{" "}
@@ -1297,7 +1297,7 @@ function PlayWorkspace() {
                         </div>
                         <div className="rounded-xl bg-emerald-50 px-3 py-1.5 text-emerald-950">
                           <strong className="text-emerald-800">✅ Rota Sokratik Rehber:</strong>{" "}
-                          Öğrenme Pasaportunu okuyarak cevabı{" "}
+                          Öğrenme Haritasını okuyarak cevabı{" "}
                           <strong>kendi kendine buldurur</strong> (Ali → Ela → Kerem değiştirip farkı gör!).
                         </div>
                       </div>
